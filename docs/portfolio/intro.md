@@ -10,5 +10,4 @@ that I have been doing, please check out my github at
 ```
 https://github.com/chroniclesofcode
 ```
-If you have time, you can also check out the 'Thoughts' section or the
-'Programming' section in the top bar!
+If you have time, you can also check out the 'Thoughts' section in the top bar!
